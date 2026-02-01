@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Go role auth",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
